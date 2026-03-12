@@ -1,118 +1,129 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的个人主页</title>
+    <title>Personal Homepage | Jiudong Yang</title>
     <style>
-        /* 全局极简样式 */
+        /* Global minimalist style */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: "Helvetica Neue", Arial, sans-serif;
+            font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         }
         body {
             max-width: 800px;
             margin: 0 auto;
             padding: 40px 20px;
-            color: #333;
-            background-color: #f8f9fa;
-            line-height: 1.6;
+            color: #2d3748;
+            background-color: #f7fafc;
+            line-height: 1.7;
         }
-        /* 头像 */
+        /* Avatar */
         .avatar {
             width: 120px;
             height: 120px;
             border-radius: 50%;
-            margin: 0 auto 20px;
+            margin: 0 auto 24px;
             display: block;
-            border: 2px solid #eee;
+            border: 2px solid #e2e8f0;
         }
-        /* 核心信息区 */
+        /* Core info section */
         .info {
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 48px;
         }
         .name {
-            font-size: 28px;
+            font-size: 32px;
             font-weight: 600;
             margin-bottom: 8px;
+            color: #1a202c;
         }
-        .desc {
-            color: #666;
-            font-size: 16px;
-            margin-bottom: 20px;
+        .title {
+            color: #4a5568;
+            font-size: 18px;
+            margin-bottom: 24px;
         }
-        /* 联系方式 */
+        /* Contact links */
         .contact {
             list-style: none;
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 24px;
             flex-wrap: wrap;
         }
         .contact a {
-            color: #2f80ed;
+            color: #2b6cb0;
             text-decoration: none;
-            font-size: 14px;
+            font-size: 15px;
+            transition: all 0.2s ease;
         }
         .contact a:hover {
             text-decoration: underline;
+            color: #2c5282;
         }
-        /* 项目/简介区 */
+        /* Section style */
         .section {
-            margin: 40px 0;
+            margin: 48px 0;
         }
         .section-title {
-            font-size: 20px;
+            font-size: 22px;
             font-weight: 600;
             margin-bottom: 16px;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #e2e8f0;
             padding-bottom: 8px;
+            color: #1a202c;
         }
         .section-content {
-            color: #444;
-            font-size: 15px;
+            color: #4a5568;
+            font-size: 16px;
         }
         .project-item {
-            margin-bottom: 12px;
+            margin-bottom: 16px;
         }
         .project-item a {
-            color: #2f80ed;
+            color: #2b6cb0;
             text-decoration: none;
+        }
+        .project-item a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <!-- 头像（替换成你的头像链接，也可以删掉这行不用） -->
-    <img src="https://picsum.photos/120/120" alt="头像" class="avatar">
+    <!-- Avatar (replace with your image URL, remove this line if not needed) -->
+    <img src="https://picsum.photos/120/120" alt="Profile Picture" class="avatar">
     
-    <!-- 核心信息 -->
+    <!-- Core personal info -->
     <div class="info">
-        <h1 class="name">张三</h1>
-        <p class="desc">前端开发者 | 专注极简设计与高效开发</p>
+        <h1 class="name">Jiudong Yang</h1>
+        <p class="title">Frontend Developer | Focus on Minimalist Design & Efficient Development</p>
         <ul class="contact">
-            <li><a href="mailto:zhangsan@example.com">邮箱</a></li>
-            <li><a href="https://github.com/zhangsan" target="_blank">GitHub</a></li>
-            <li><a href="https://blog.zhangsan.com" target="_blank">博客</a></li>
+            <li><a href="mailto:yangjiudong@example.com">Email</a></li>
+            <li><a href="https://github.com/yangjiudong" target="_blank">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/yangjiudong" target="_blank">LinkedIn</a></li>
+            <li><a href="https://blog.yangjiudong.com" target="_blank">Blog</a></li>
         </ul>
     </div>
 
-    <!-- 关于我 -->
+    <!-- About section -->
     <div class="section">
-        <h2 class="section-title">关于我</h2>
+        <h2 class="section-title">About Me</h2>
         <div class="section-content">
-            热爱编程，专注前端领域，擅长 HTML/CSS/JavaScript，追求简洁、高效的代码风格。
+            Passionate about software development with a focus on frontend technologies. 
+            Specialized in HTML/CSS/JavaScript and modern frameworks, committed to building 
+            clean, maintainable, and user-centric web applications.
         </div>
     </div>
 
-    <!-- 项目展示 -->
+    <!-- Projects section -->
     <div class="section">
-        <h2 class="section-title">项目</h2>
+        <h2 class="section-title">Projects</h2>
         <div class="section-content">
-            <div class="project-item">✦ <a href="#" target="_blank">极简个人主页</a> - 基于纯 HTML/CSS 构建的轻量级个人主页</div>
-            <div class="project-item">✦ <a href="#" target="_blank">工具集</a> - 日常开发常用的小工具合集</div>
+            <div class="project-item">✦ <a href="#" target="_blank">Minimal Personal Homepage</a> - Lightweight personal portfolio built with pure HTML/CSS</div>
+            <div class="project-item">✦ <a href="#" target="_blank">Developer Toolkit</a> - Collection of handy tools for daily development workflows</div>
+            <div class="project-item">✦ <a href="#" target="_blank">Responsive UI Components</a> - Reusable, accessible frontend components library</div>
         </div>
     </div>
 </body>
