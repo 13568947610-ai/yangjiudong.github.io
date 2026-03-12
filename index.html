@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        /* 全局极简样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+        }
+        body {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            color: #333;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+        /* 头像 */
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: block;
+            border: 2px solid #eee;
+        }
+        /* 核心信息区 */
+        .info {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .name {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .desc {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        /* 联系方式 */
+        .contact {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .contact a {
+            color: #2f80ed;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        /* 项目/简介区 */
+        .section {
+            margin: 40px 0;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        .section-content {
+            color: #444;
+            font-size: 15px;
+        }
+        .project-item {
+            margin-bottom: 12px;
+        }
+        .project-item a {
+            color: #2f80ed;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- 头像（替换成你的头像链接，也可以删掉这行不用） -->
+    <img src="https://picsum.photos/120/120" alt="头像" class="avatar">
+    
+    <!-- 核心信息 -->
+    <div class="info">
+        <h1 class="name">张三</h1>
+        <p class="desc">前端开发者 | 专注极简设计与高效开发</p>
+        <ul class="contact">
+            <li><a href="mailto:zhangsan@example.com">邮箱</a></li>
+            <li><a href="https://github.com/zhangsan" target="_blank">GitHub</a></li>
+            <li><a href="https://blog.zhangsan.com" target="_blank">博客</a></li>
+        </ul>
+    </div>
+
+    <!-- 关于我 -->
+    <div class="section">
+        <h2 class="section-title">关于我</h2>
+        <div class="section-content">
+            热爱编程，专注前端领域，擅长 HTML/CSS/JavaScript，追求简洁、高效的代码风格。
+        </div>
+    </div>
+
+    <!-- 项目展示 -->
+    <div class="section">
+        <h2 class="section-title">项目</h2>
+        <div class="section-content">
+            <div class="project-item">✦ <a href="#" target="_blank">极简个人主页</a> - 基于纯 HTML/CSS 构建的轻量级个人主页</div>
+            <div class="project-item">✦ <a href="#" target="_blank">工具集</a> - 日常开发常用的小工具合集</div>
+        </div>
+    </div>
+</body>
+</html>
